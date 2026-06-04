@@ -1,6 +1,4 @@
-import uuid
-from datetime import datetime
-from sqlalchemy import String, Boolean, DateTime, Enum as SAEnum
+from sqlalchemy import String, Boolean,  Enum as SAEnum
 from sqlalchemy.orm import Mapped, mapped_column
 from app.core.database import BaseModel
 import enum
